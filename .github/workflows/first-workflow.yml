@@ -1,0 +1,12 @@
+name: Fist workflow
+on: workflow_dispatch
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello Github Actions
+        run: echo "Hello this is first workflow in github actions"
+      - name: Hello Github Actions
+        run: echo "end github action"
+    
+    
